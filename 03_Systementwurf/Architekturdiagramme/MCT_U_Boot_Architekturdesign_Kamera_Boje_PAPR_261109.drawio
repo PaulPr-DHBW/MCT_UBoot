@@ -1,0 +1,427 @@
+<mxfile host="app.diagrams.net" pages="5">
+  <diagram name="1 · Architektur und Datenflüsse" id="p1">
+    <mxGraphModel dx="1685" dy="913" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1720" pageHeight="875" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;fillColor=none;strokeColor=none;align=left;fontSize=34;fontColor=#183449;" value="Kamera, Ethernet und Boje" vertex="1">
+          <mxGeometry height="60" width="1650" x="40" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;fillColor=none;strokeColor=none;align=left;fontSize=19;fontColor=#183449;" value="Physische Architektur und gerichtete Datenflüsse " vertex="1">
+          <mxGeometry height="40" width="1620" x="40" y="87" as="geometry" />
+        </mxCell>
+        <mxCell id="boot" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;swimlane;startSize=49;horizontal=1;collapsible=0;rounded=0;fillColor=#174859;swimlaneFillColor=#F1F6F7;strokeColor=#60919A;fontColor=#FFFFFF;fontSize=22;align=left;spacingLeft=16;" value="U-Boot  /  Kamera- und Ethernet-Einheit" vertex="1">
+          <mxGeometry height="480" width="810" x="60" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="uart" parent="boot" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;rounded=1;arcSize=8;spacing=5;fontSize=17;strokeWidth=2;fillColor=#FDF8EA;strokeColor=#9B792D;fontColor=#183449;" value="UART&#xa;TX / RX&#xa;GND" vertex="1">
+          <mxGeometry height="180" width="134" x="7" y="227" as="geometry" />
+        </mxCell>
+        <mxCell id="esp" parent="boot" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;rounded=1;arcSize=8;spacing=5;fontSize=17;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#416A74;fontColor=#183449;" value="ESP32-S3&#xa;mit PSRAM" vertex="1">
+          <mxGeometry height="180" width="167" x="300" y="227" as="geometry" />
+        </mxCell>
+        <mxCell id="cam" parent="boot" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;rounded=1;arcSize=8;spacing=5;fontSize=17;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#416A74;fontColor=#183449;" value="OV2640" vertex="1">
+          <mxGeometry height="57" width="167" x="300" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="eth" parent="boot" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;rounded=1;arcSize=8;spacing=5;fontSize=17;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#416A74;fontColor=#183449;" value="W5500&#xa;Ethernet" vertex="1">
+          <mxGeometry height="180" width="153" x="626" y="227" as="geometry" />
+        </mxCell>
+        <mxCell id="uartname" parent="boot" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;fillColor=none;strokeColor=none;align=left;fontSize=15;fontColor=#183449;" value="Externe Schnittstelle&#xa;zum DHBW-Controller" vertex="1">
+          <mxGeometry height="48" width="270" x="7" y="407" as="geometry" />
+        </mxCell>
+        <mxCell id="buoy" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;swimlane;startSize=49;horizontal=1;collapsible=0;rounded=0;fillColor=#174859;swimlaneFillColor=#F1F6F7;strokeColor=#60919A;fontColor=#FFFFFF;fontSize=22;align=left;spacingLeft=16;" value="Boje  /  WLAN und Routerversorgung" vertex="1">
+          <mxGeometry height="480" width="680" x="1020" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="lan" parent="buoy" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;rounded=1;arcSize=8;spacing=5;fontSize=17;strokeWidth=2;fillColor=#FDF8EA;strokeColor=#9B792D;fontColor=#183449;" value="LAN-Port&#xa;RJ45" vertex="1">
+          <mxGeometry height="180" width="105" x="10" y="227" as="geometry" />
+        </mxCell>
+        <mxCell id="mango" parent="buoy" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;rounded=1;arcSize=8;spacing=5;fontSize=17;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#416A74;fontColor=#183449;" value="WLAN-Router&#xa;GL-MT300N-V2" vertex="1">
+          <mxGeometry height="180" width="160" x="237" y="227" as="geometry" />
+        </mxCell>
+        <mxCell id="pwr" parent="buoy" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;rounded=1;arcSize=8;spacing=5;fontSize=17;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#416A74;fontColor=#183449;" value="5-V-Versorgung" vertex="1">
+          <mxGeometry height="57" width="160" x="237" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="wifi" parent="buoy" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;rounded=1;arcSize=8;spacing=5;fontSize=17;strokeWidth=2;fillColor=#FDF8EA;strokeColor=#9B792D;fontColor=#183449;" value="WLAN&#xa;2,4 GHz" vertex="1">
+          <mxGeometry height="180" width="125" x="550" y="227" as="geometry" />
+        </mxCell>
+        <mxCell id="wifiname" parent="buoy" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;fillColor=none;strokeColor=none;align=left;fontSize=15;fontColor=#183449;" value="Externe Schnittstelle&#xa;für einen Webclient" vertex="1">
+          <mxGeometry height="56" width="190" x="490" y="407" as="geometry" />
+        </mxCell>
+        <mxCell id="wireless" parent="buoy" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;fillColor=none;strokeColor=none;align=left;fontSize=16;fontColor=#183449;" value="Funkzugang" vertex="1">
+          <mxGeometry height="35" width="135" x="415" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="spi" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;fillColor=none;strokeColor=none;align=left;fontSize=17;fontColor=#183449;" value="SPI" vertex="1">
+          <mxGeometry height="35" width="141" x="545" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="tether" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;fillColor=none;strokeColor=none;align=left;fontSize=16;fontColor=#183449;" value="Ethernet-Tether&#xa;10/100 Mbit/s" vertex="1">
+          <mxGeometry height="63" width="130" x="880" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="v0" edge="1" parent="1" source="esp" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#007369;fontColor=#007369;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.2;entryX=0;entryY=0.2;exitPerimeter=0;entryPerimeter=0;" target="eth" value="JPEG-Video">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t0" edge="1" parent="1" source="esp" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#245A9A;fontColor=#245A9A;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="eth" value="Telemetrie">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b0" edge="1" parent="1" source="eth" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#864B83;fontColor=#864B83;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.8;entryX=1;entryY=0.8;exitPerimeter=0;entryPerimeter=0;" target="esp" value="Befehl(aktion)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" edge="1" parent="1" source="eth" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#007369;fontColor=#007369;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.2;entryX=0;entryY=0.2;exitPerimeter=0;entryPerimeter=0;" target="lan" value="JPEG-Video">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" edge="1" parent="1" source="eth" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#245A9A;fontColor=#245A9A;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="lan" value="Telemetrie">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" edge="1" parent="1" source="lan" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#864B83;fontColor=#864B83;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.8;entryX=1;entryY=0.8;exitPerimeter=0;entryPerimeter=0;" target="eth" value="Befehl(aktion)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" edge="1" parent="1" source="lan" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#007369;fontColor=#007369;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.2;entryX=0;entryY=0.2;exitPerimeter=0;entryPerimeter=0;" target="mango" value="JPEG-Video">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" edge="1" parent="1" source="lan" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#245A9A;fontColor=#245A9A;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="mango" value="Telemetrie">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" edge="1" parent="1" source="mango" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#864B83;fontColor=#864B83;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.8;entryX=1;entryY=0.8;exitPerimeter=0;entryPerimeter=0;" target="lan" value="Befehl(aktion)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" edge="1" parent="1" source="mango" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#007369;fontColor=#007369;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.2;entryX=0;entryY=0.2;exitPerimeter=0;entryPerimeter=0;" target="wifi" value="JPEG-Video">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" edge="1" parent="1" source="mango" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#245A9A;fontColor=#245A9A;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="wifi" value="Telemetrie">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" edge="1" parent="1" source="wifi" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#864B83;fontColor=#864B83;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.8;entryX=1;entryY=0.8;exitPerimeter=0;entryPerimeter=0;" target="mango" value="Befehl(aktion)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ut" edge="1" parent="1" source="uart" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#245A9A;fontColor=#245A9A;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="esp" value="Telemetrie">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ub" edge="1" parent="1" source="esp" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#864B83;fontColor=#864B83;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.8;entryX=1;entryY=0.8;exitPerimeter=0;entryPerimeter=0;" target="uart" value="Befehl(aktion)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cv" edge="1" parent="1" source="cam" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#007369;fontColor=#007369;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=0.22;exitY=1;entryX=0.22;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="esp" value="JPEG / DVP">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cfg" edge="1" parent="1" source="esp" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#52646D;fontColor=#52646D;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=0.82;exitY=0;entryX=0.82;entryY=1;exitPerimeter=0;entryPerimeter=0;" target="cam" value="XCLK / SCCB">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="supply" edge="1" parent="1" source="pwr" style="edgeStyle=none;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#A26516;fontColor=#A26516;fontSize=15;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="mango" value="5 V DC · Micro-USB">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="commands" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;fillColor=none;strokeColor=none;align=left;fontSize=19;fontColor=#864B83;" value="Befehl(aktion)   ·   Vom Webclient zum DHBW-Controller, z. B. Abtauchen, Auftauchen, Links, Rechts." vertex="1">
+          <mxGeometry height="38" width="1615" x="67" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="status" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Helvetica;fillColor=none;strokeColor=none;align=left;fontSize=19;fontColor=#245A9A;" value="Telemetrie   ·   Vom DHBW-Controller zur Website: Tiefe, aktuelle Geschwindigkeitsstufe, Neigungswinkel und Wasserleck (ja/nein)." vertex="1">
+          <mxGeometry height="42" width="1615" x="67" y="710" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="2 · Schnittstellen" id="p37">
+    <mxGraphModel page="1" pageWidth="1300" pageHeight="840" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell value="Schnittstellen und Verantwortlichkeiten" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#183449;strokeColor=none;fontColor=white;fontSize=28;fontFamily=Helvetica;" vertex="1" parent="1" id="n38">
+          <mxGeometry x="38" y="27" width="1220" height="48" as="geometry" />
+        </mxCell>
+        <mxCell value="Die Website läuft im Browser. Welches Gerät die Seiten ausliefert, ist eine eigene Architekturentscheidung." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=none;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n39">
+          <mxGeometry x="40" y="78" width="1220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell value="Verbindung" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#245E91;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n40">
+          <mxGeometry x="40" y="138" width="213" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="Signale und Richtung" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#245E91;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n41">
+          <mxGeometry x="255" y="138" width="490" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="Aufgabe und offene Festlegungen" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#245E91;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n42">
+          <mxGeometry x="747" y="138" width="511" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="OV2640 ↔ ESP" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n43">
+          <mxGeometry x="40" y="178" width="213" height="83" as="geometry" />
+        </mxCell>
+        <mxCell value="Sensor → ESP: D0…D7, PCLK, VSYNC, HREF. ESP → Sensor: XCLK. SCCB: SIOC, SIOD." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n44">
+          <mxGeometry x="255" y="178" width="490" height="83" as="geometry" />
+        </mxCell>
+        <mxCell value="JPEG erfassen und im PSRAM puffern. GPIO-Zuordnung und Takte hängen vom Kameraboard ab." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n45">
+          <mxGeometry x="747" y="178" width="511" height="83" as="geometry" />
+        </mxCell>
+        <mxCell value="ESP ↔ W5500" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n46">
+          <mxGeometry x="40" y="263" width="213" height="74" as="geometry" />
+        </mxCell>
+        <mxCell value="SPI: SCLK, MOSI und CS vom ESP, MISO zum ESP." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n47">
+          <mxGeometry x="255" y="263" width="490" height="74" as="geometry" />
+        </mxCell>
+        <mxCell value="Ethernet-Treiber transportiert Bilder, Befehle und Status. SPI-Takt und Nutzung von INT/RST am Modul prüfen." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n48">
+          <mxGeometry x="747" y="263" width="511" height="74" as="geometry" />
+        </mxCell>
+        <mxCell value="Rumpf ↔ Boje" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n49">
+          <mxGeometry x="40" y="339" width="213" height="72" as="geometry" />
+        </mxCell>
+        <mxCell value="RJ45-Ethernet über Tether zum LAN-Port. 10BASE-T oder 100BASE-TX." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n50">
+          <mxGeometry x="255" y="339" width="490" height="72" as="geometry" />
+        </mxCell>
+        <mxCell value="Kabeldurchführung und Zugentlastung an der Systemgrenze. Ausgehandelte Linkrate am Aufbau prüfen." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n51">
+          <mxGeometry x="747" y="339" width="511" height="72" as="geometry" />
+        </mxCell>
+        <mxCell value="Boje ↔ Smartphone" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n52">
+          <mxGeometry x="40" y="413" width="213" height="75" as="geometry" />
+        </mxCell>
+        <mxCell value="Lokales WLAN bei 2,4 GHz (802.11b/g/n). Router leitet Daten zwischen LAN und WLAN weiter." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n53">
+          <mxGeometry x="255" y="413" width="490" height="75" as="geometry" />
+        </mxCell>
+        <mxCell value="Browser lädt Bedienseite und Stream. Lokale Adresse, IP-Vergabe und Hosting offen." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n54">
+          <mxGeometry x="747" y="413" width="511" height="75" as="geometry" />
+        </mxCell>
+        <mxCell value="ESP ↔ DHBW-µC" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n55">
+          <mxGeometry x="40" y="490" width="213" height="96" as="geometry" />
+        </mxCell>
+        <mxCell value="UART: TX → RX in beiden Richtungen, gemeinsame Masse." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n56">
+          <mxGeometry x="255" y="490" width="490" height="96" as="geometry" />
+        </mxCell>
+        <mxCell value="Befehl(aktion) hin, Telemetrie zurück. Prüfsumme, Sequenznummer und Heartbeat vorgesehen. Pegel, Baudrate, Paketformat und Timeout offen." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n57">
+          <mxGeometry x="747" y="490" width="511" height="96" as="geometry" />
+        </mxCell>
+        <mxCell value="Mensch ↔ Website" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n58">
+          <mxGeometry x="40" y="588" width="213" height="90" as="geometry" />
+        </mxCell>
+        <mxCell value="Eingabe: Fahr-, Lenk- und Tauchbefehle. Ausgabe: Livebild und Telemetrie." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n59">
+          <mxGeometry x="255" y="588" width="490" height="90" as="geometry" />
+        </mxCell>
+        <mxCell value="Vorschlag: MJPEG über HTTP; separater Kanal für Befehle und Status. Verbindungsverlust anzeigen; Reaktion mit Fahrzeugteam festlegen." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n60">
+          <mxGeometry x="747" y="588" width="511" height="90" as="geometry" />
+        </mxCell>
+        <mxCell value="Versorgung" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n61">
+          <mxGeometry x="40" y="680" width="213" height="78" as="geometry" />
+        </mxCell>
+        <mxCell value="Boje: 5 V am Micro-USB-Eingang (Netzteilauslegung 2 A). Rumpf: Bordversorgung an Kamera und Ethernet-Modul." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n62">
+          <mxGeometry x="255" y="680" width="490" height="78" as="geometry" />
+        </mxCell>
+        <mxCell value="Spannung am konkreten ESP-Board und W5500-Modul sowie verfügbare GPIOs vor der Verdrahtung prüfen." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n63">
+          <mxGeometry x="747" y="680" width="511" height="78" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3 · Datenraten" id="p64">
+    <mxGraphModel page="1" pageWidth="1300" pageHeight="840" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell value="Vom Kamerabild zur Ethernet-Datenrate" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#183449;strokeColor=none;fontColor=white;fontSize=28;fontFamily=Helvetica;" vertex="1" parent="1" id="n65">
+          <mxGeometry x="38" y="27" width="1220" height="48" as="geometry" />
+        </mxCell>
+        <mxCell value="Gewünscht: 1280 × 720 Pixel. 30 Bilder/s sind ein Prüfziel. Bisheriges Ziel für das Bildalter am Smartphone: höchstens 300 ms." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=none;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n66">
+          <mxGeometry x="40" y="78" width="1220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell value="JPEG-NUTZDATEN   /   Bildgröße am Kameratreiber messen" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#04776F;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n67">
+          <mxGeometry x="40" y="132" width="1220" height="34" as="geometry" />
+        </mxCell>
+        <mxCell value="R = 8 × mittlere JPEG-Größe [Byte/Bild] × Bildrate [Bilder/s]. Die Bildgröße hängt von Motiv, Beleuchtung, Auflösung und JPEG-Qualität ab. Folgende Werte sind reine Rechenbeispiele für einen Stream." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#E3F1EF;strokeColor=none;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n68">
+          <mxGeometry x="40" y="171" width="1220" height="64" as="geometry" />
+        </mxCell>
+        <mxCell value="JPEG-Größe" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#245E91;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n69">
+          <mxGeometry x="40" y="252" width="258" height="36" as="geometry" />
+        </mxCell>
+        <mxCell value="Bildrate" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#245E91;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n70">
+          <mxGeometry x="300" y="252" width="283" height="36" as="geometry" />
+        </mxCell>
+        <mxCell value="Videonutzdaten" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#245E91;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n71">
+          <mxGeometry x="585" y="252" width="278" height="36" as="geometry" />
+        </mxCell>
+        <mxCell value="Bei 10 Mbit/s brutto" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#245E91;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n72">
+          <mxGeometry x="865" y="252" width="393" height="36" as="geometry" />
+        </mxCell>
+        <mxCell value="50 kB/Bild" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n73">
+          <mxGeometry x="40" y="290" width="258" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="15 Bilder/s" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n74">
+          <mxGeometry x="300" y="290" width="283" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="6,00 Mbit/s" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n75">
+          <mxGeometry x="585" y="290" width="278" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="60 % allein für Bilddaten" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n76">
+          <mxGeometry x="865" y="290" width="393" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="50 kB/Bild" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n77">
+          <mxGeometry x="40" y="330" width="258" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="30 Bilder/s" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n78">
+          <mxGeometry x="300" y="330" width="283" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="12,00 Mbit/s" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n79">
+          <mxGeometry x="585" y="330" width="278" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="Übersteigt die Linkrate" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n80">
+          <mxGeometry x="865" y="330" width="393" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="100 kB/Bild" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n81">
+          <mxGeometry x="40" y="370" width="258" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="30 Bilder/s" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n82">
+          <mxGeometry x="300" y="370" width="283" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="24,00 Mbit/s" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n83">
+          <mxGeometry x="585" y="370" width="278" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="Übersteigt die Linkrate" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n84">
+          <mxGeometry x="865" y="370" width="393" height="38" as="geometry" />
+        </mxCell>
+        <mxCell value="AUSLEGUNG UND MESSUNG   /   1 kB = 1 000 Byte" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#04776F;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n85">
+          <mxGeometry x="40" y="430" width="1220" height="34" as="geometry" />
+        </mxCell>
+        <mxCell value="Messpunkt" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#245E91;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n86">
+          <mxGeometry x="40" y="475" width="238" height="35" as="geometry" />
+        </mxCell>
+        <mxCell value="Auswertung" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#245E91;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n87">
+          <mxGeometry x="280" y="475" width="978" height="35" as="geometry" />
+        </mxCell>
+        <mxCell value="Kamerabus / SPI" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n88">
+          <mxGeometry x="40" y="512" width="238" height="80" as="geometry" />
+        </mxCell>
+        <mxCell value="DVP überträgt bis zu 8 Datenbits je gültigem Pixeltakt. JPEG-Mittelwert und Bustakt getrennt betrachten. SPI am W5500: bis 80 MHz laut Datenblatt; Transaktionen und Pausen verringern den Nutzdurchsatz." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n89">
+          <mxGeometry x="280" y="512" width="978" height="80" as="geometry" />
+        </mxCell>
+        <mxCell value="Ethernet / WLAN" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n90">
+          <mxGeometry x="40" y="594" width="238" height="80" as="geometry" />
+        </mxCell>
+        <mxCell value="Pro Richtung: Video, Telemetrie bzw. Befehle plus Protokollrahmen, Quittungen und Wiederholungen. Ein Videostream an ein Smartphone. Mango: Ethernet 10/100 Mbit/s, WLAN bis 300 Mbit/s brutto." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F4F7F8;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n91">
+          <mxGeometry x="280" y="594" width="978" height="80" as="geometry" />
+        </mxCell>
+        <mxCell value="Prüfung am Prototyp" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n92">
+          <mxGeometry x="40" y="676" width="238" height="99" as="geometry" />
+        </mxCell>
+        <mxCell value="Unterwasserbild bei Bewegung und wenig Licht streamen. JPEG-Bytes je Bild, Bilder/s und Datenrate je Sekunde erfassen. Am Browser angezeigte Zeitmarke mit der Aufnahmezeit vergleichen (gemeinsame Zeitbasis). Währenddessen Befehle senden und deren Verzögerung messen." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n93">
+          <mxGeometry x="280" y="676" width="978" height="99" as="geometry" />
+        </mxCell>
+        <mxCell value="Empfohlener Ersttest: 1280 × 720 bei 10–15 Bildern/s. Für flüssigere Bewegungen 800 × 600 bei 30 Bildern/s vergleichen. Sensor- und Browserbildrate getrennt messen." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#E3F1EF;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n94">
+          <mxGeometry x="40" y="782" width="1220" height="52" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="4 · Software" id="p95">
+    <mxGraphModel page="1" pageWidth="1300" pageHeight="840" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell value="Livebild und Fahrzeugsteuerung" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#183449;strokeColor=none;fontColor=white;fontSize=28;fontFamily=Helvetica;" vertex="1" parent="1" id="n96">
+          <mxGeometry x="38" y="27" width="1220" height="48" as="geometry" />
+        </mxCell>
+        <mxCell value="Logische Schnittstellensicht. Rechts stehen die Funktionen der Website für genau einen externen Bedienclient." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=none;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n97">
+          <mxGeometry x="40" y="78" width="1220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell value="ESP32-S3" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#04776F;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n98">
+          <mxGeometry x="40" y="142" width="375" height="34" as="geometry" />
+        </mxCell>
+        <mxCell value="LOKALES NETZ" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#04776F;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n99">
+          <mxGeometry x="463" y="142" width="344" height="34" as="geometry" />
+        </mxCell>
+        <mxCell value="EXTERNE WEBCLIENT-SCHNITTSTELLE" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#04776F;strokeColor=none;fontColor=white;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n100">
+          <mxGeometry x="875" y="142" width="385" height="34" as="geometry" />
+        </mxCell>
+        <mxCell value="Kameratreiber und PSRAM&#xa;JPEG-Bild bereitstellen" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#E3F1EF;strokeColor=#04776F;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n101">
+          <mxGeometry x="40" y="213" width="375" height="82" as="geometry" />
+        </mxCell>
+        <mxCell value="Bildstream&#xa;Vorschlag: MJPEG über HTTP" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#E3F1EF;strokeColor=#04776F;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n102">
+          <mxGeometry x="463" y="213" width="344" height="82" as="geometry" />
+        </mxCell>
+        <mxCell value="Liveansicht&#xa;Empfangene Bilder anzeigen" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#E3F1EF;strokeColor=#04776F;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n103">
+          <mxGeometry x="875" y="213" width="385" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="e104" source="n101" target="n102" parent="1" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#04776F;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e105" source="n102" target="n103" parent="1" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#04776F;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell value="Befehle prüfen und an den DHBW-µC weiterleiten" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#E3F1EF;strokeColor=#04776F;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n106">
+          <mxGeometry x="40" y="372" width="375" height="82" as="geometry" />
+        </mxCell>
+        <mxCell value="Befehlskanal&#xa;Nachrichtenformat offen" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#E3F1EF;strokeColor=#04776F;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n107">
+          <mxGeometry x="463" y="372" width="344" height="82" as="geometry" />
+        </mxCell>
+        <mxCell value="Bedienelemente&#xa;Befehl(aktion) · z. B. Abtauchen, Auftauchen, Links, Rechts" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#E3F1EF;strokeColor=#04776F;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n108">
+          <mxGeometry x="875" y="372" width="385" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="e109" source="n108" target="n107" parent="1" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#04776F;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e110" source="n107" target="n106" parent="1" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#04776F;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell value="Messwerte und Status vom DHBW-µC übernehmen" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#E3F1EF;strokeColor=#04776F;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n111">
+          <mxGeometry x="40" y="531" width="375" height="82" as="geometry" />
+        </mxCell>
+        <mxCell value="Telemetriekanal&#xa;Aktualisierungsrate offen" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#E3F1EF;strokeColor=#04776F;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n112">
+          <mxGeometry x="463" y="531" width="344" height="82" as="geometry" />
+        </mxCell>
+        <mxCell value="Tiefe, aktuelle Geschwindigkeitsstufe, Neigungswinkel, Wasserleck (ja/nein)" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#E3F1EF;strokeColor=#04776F;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n113">
+          <mxGeometry x="875" y="531" width="385" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="e114" source="n111" target="n112" parent="1" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#04776F;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e115" source="n112" target="n113" parent="1" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#04776F;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell value="Website laden: Der Browser fordert die Bedienseite über das Bojen-WLAN von einem lokalen Webserver an. Dessen Standort ist offen. Der Mango verbindet die Teilnehmer im lokalen Netz." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#F1F5F6;strokeColor=none;fontColor=#183449;fontSize=18;fontFamily=Helvetica;" vertex="1" parent="1" id="n116">
+          <mxGeometry x="40" y="670" width="1220" height="82" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="5 · Quellen" id="p117">
+    <mxGraphModel page="1" pageWidth="1300" pageHeight="840" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell value="Quellen und Projektstand" style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#183449;strokeColor=none;fontColor=white;fontSize=28;fontFamily=Helvetica;" vertex="1" parent="1" id="n118">
+          <mxGeometry x="38" y="27" width="1220" height="48" as="geometry" />
+        </mxCell>
+        <mxCell value="Die verlinkten Herstellerunterlagen beschreiben Geräteeigenschaften. Die erreichbaren Bildraten und Latenzen sind am Prototyp zu prüfen." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=none;strokeColor=none;fontColor=#183449;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1" id="n119">
+          <mxGeometry x="40" y="78" width="1220" height="40" as="geometry" />
+        </mxCell>
+        <object id="n120" label="Projektentwurf · Version 0.1 vom 10.10.2026" link="https://chatgpt.com/library?file_id=libfile_b497540708c08191927c027bd0f3a06a&amp;account_id=personal">
+          <mxCell style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#04776F;strokeColor=none;fontColor=white;fontSize=19;fontFamily=Helvetica;" vertex="1" parent="1">
+            <mxGeometry x="40" y="145" width="1220" height="42" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell value="U-Boot-Spezifikationsheft, S. 2–3, 8, 13 und 16: Topologie, Komponenten, UART-Konzept und Bildziele." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n121">
+          <mxGeometry x="40" y="188" width="1220" height="57" as="geometry" />
+        </mxCell>
+        <object id="n122" label="Espressif · ESP32 Camera Driver" link="https://github.com/espressif/esp32-camera">
+          <mxCell style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#04776F;strokeColor=none;fontColor=white;fontSize=19;fontFamily=Helvetica;" vertex="1" parent="1">
+            <mxGeometry x="40" y="266" width="1220" height="42" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell value="OV2640-Unterstützung, Kamerasignale, JPEG-Puffer und HTTP-Beispiel für einen JPEG-Stream." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n123">
+          <mxGeometry x="40" y="309" width="1220" height="57" as="geometry" />
+        </mxCell>
+        <object id="n124" label="OmniVision · OV2640" link="https://dl.espressif.com/dl/schematics/Camera_OV2640.pdf">
+          <mxCell style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#04776F;strokeColor=none;fontColor=white;fontSize=19;fontFamily=Helvetica;" vertex="1" parent="1">
+            <mxGeometry x="40" y="387" width="1220" height="42" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell value="30 Bilder/s bei 800 × 600, 15 bei SXGA/UXGA. Für 1280 × 720 ist keine eigene Bildrate spezifiziert. Zuerst 10–15 Bilder/s prüfen." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n125">
+          <mxGeometry x="40" y="430" width="1220" height="57" as="geometry" />
+        </mxCell>
+        <object id="n126" label="WIZnet · W5500" link="https://docs.wiznet.io/Product/Chip/Ethernet/W5500">
+          <mxCell style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#04776F;strokeColor=none;fontColor=white;fontSize=19;fontFamily=Helvetica;" vertex="1" parent="1">
+            <mxGeometry x="40" y="508" width="1220" height="42" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell value="SPI-Schnittstelle bis 80 MHz; Ethernet-MAC und PHY für 10BASE-T und 100BASE-TX." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n127">
+          <mxGeometry x="40" y="551" width="1220" height="57" as="geometry" />
+        </mxCell>
+        <object id="n128" label="GL.iNet · GL-MT300N-V2" link="https://docs.gl-inet.com/router/en/3/specification/gl-mt300n-v2/">
+          <mxCell style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#04776F;strokeColor=none;fontColor=white;fontSize=19;fontFamily=Helvetica;" vertex="1" parent="1">
+            <mxGeometry x="40" y="629" width="1220" height="42" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell value="LAN-Port, WLAN-Frequenz und maximale physische Linkraten sowie Micro-USB-Versorgung." style="rounded=0;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;fillColor=#EAF2F5;strokeColor=none;fontColor=#183449;fontSize=17;fontFamily=Helvetica;" vertex="1" parent="1" id="n129">
+          <mxGeometry x="40" y="672" width="1220" height="57" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
