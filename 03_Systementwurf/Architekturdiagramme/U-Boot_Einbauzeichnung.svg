@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="920" viewBox="0 0 1500 920" role="img" aria-labelledby="title desc">
+<title id="title">U-Boot und Netzwerkboje im Schnitt</title><desc id="desc">Einbauvorschlag für die Kameraelektronik im Rumpf und die Boje mit Router und eigener Powerbank. Ethernet verbindet die beiden trockenen Einbauräume.</desc>
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" stroke="#859da6" stroke-width="1.2"/></pattern>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5 0 7Z" fill="#187771"/></marker>
+<marker id="power" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#ab5818"/></marker>
+<style>text{font-family:'DejaVu Sans',sans-serif;fill:#193944}.title{font-size:38px;font-weight:bold}.section{font-size:21px;font-weight:bold}.name{font-size:18px;font-weight:bold}.small{font-size:16px}.cap{font-size:13px;letter-spacing:2px;font-weight:bold;fill:#467078}.shell{fill:url(#hatch);stroke:#284a56;stroke-width:3}.inside{fill:#fff;stroke:#486572;stroke-width:2}.wire{fill:none;stroke:#187771;stroke-width:3;stroke-linejoin:round}.leader{fill:none;stroke:#627b84;stroke-width:1.5}.board{fill:#e0f1eb;stroke:#27756b;stroke-width:2}.pad{fill:#a7b7ba;stroke:#526d75;stroke-width:1.5}</style>
+</defs>
+<rect width="1500" height="920" fill="#fff"/>
+<text x="52" y="48" class="cap">MIKROCONTROLLERTECHNIK  /  EINBAUENTWURF</text><text x="50" y="102" class="title">U-Boot und Netzwerkboje im Schnitt</text>
+<text x="1448" y="97" text-anchor="end" class="small">Prinzipdarstellung · ohne Maßstab</text>
+<path d="M50 126H1450" stroke="#284a56" stroke-width="2"/>
+<rect x="50" y="345" width="1400" height="390" fill="#edf6f8"/>
+<path d="M50 345H1450" stroke="#639da9" stroke-width="2" stroke-dasharray="13 5"/>
+<text x="66" y="332" class="small">Wasserlinie</text>
+<text x="65" y="190" class="section">Boje an der Oberfläche</text>
+<text x="65" y="219" class="small">Router und Powerbank im trockenen Innenraum.</text>
+<text x="65" y="244" class="small">Die Powerbank speist den Router über dessen Micro-USB-Eingang.</text>
+<path d="M594 213H765L821 248" class="leader"/>
+<!-- buoy hull, rim and internal shelf -->
+<path d="M810 215Q810 192 836 192H1289Q1315 192 1315 215V333Q1315 378 1270 393H856Q810 378 810 333Z" class="shell"/>
+<path d="M824 218H1301V331Q1301 365 1269 378H858Q824 366 824 332Z" class="inside"/>
+<rect x="801" y="199" width="524" height="15" rx="6" fill="#dce6e7" stroke="#365662" stroke-width="2"/>
+<path d="M830 309H1295" stroke="#b8c9c9" stroke-width="5"/>
+<rect x="872" y="244" width="168" height="62" rx="11" fill="#fff2de" stroke="#986024" stroke-width="2.5"/>
+<text x="956" y="272" text-anchor="middle" class="name">Powerbank</text><text x="956" y="295" text-anchor="middle" class="small">5-V-Ausgang</text>
+<rect x="1140" y="242" width="144" height="64" rx="7" class="board"/>
+<text x="1212" y="268" text-anchor="middle" class="name">WLAN-Router</text><text x="1212" y="291" text-anchor="middle" font-size="14">GL-MT300N-V2</text>
+<path d="M1040 277H1136" fill="none" stroke="#ab5818" stroke-width="3" marker-end="url(#power)"/><text x="1090" y="264" text-anchor="middle" class="small">5 V DC</text>
+<path d="M1210 306V335H1050V387" class="wire"/>
+<text x="1134" y="358" class="small">LAN / RJ45</text>
+<path d="M1285 255Q1350 254 1388 208" class="wire" stroke-dasharray="6 6" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="1445" y="165" text-anchor="end" class="name">WLAN · 2,4 GHz</text><text x="1445" y="188" text-anchor="end" class="small">Externer Webclient</text>
+<!-- tether -->
+<path d="M1050 381C1050 482 1032 526 954 546S874 592 841 590" fill="none" stroke="#284a56" stroke-width="9"/>
+<path d="M1050 381C1050 482 1032 526 954 546S874 592 841 590" fill="none" stroke="#7bbcb1" stroke-width="3"/>
+<rect x="1038" y="376" width="24" height="22" class="pad"/><path d="M1038 401H1062" stroke="#335762" stroke-width="5"/>
+<text x="1123" y="475" class="name">Ethernet-Tether</text><text x="1123" y="501" class="small">10/100 Mbit/s · bidirektional</text>
+<path d="M1111 485H1064L1022 497" class="leader"/>
+<text x="1110" y="575" class="small">Kabeldurchführung abdichten,</text><text x="1110" y="598" class="small">Kabel an beiden Gehäusen zugentlasten.</text>
+<path d="M1098 572H1084L1061 399" class="leader"/>
+<!-- submarine dry hull -->
+<text x="66" y="408" class="section">U-Boot unter Wasser</text>
+<text x="66" y="435" class="small">Längsschnitt durch den Kamera- und Netzwerkbereich</text>
+<path d="M209 496H801Q838 496 838 529V652Q838 680 804 680H209Z" class="shell"/>
+<path d="M211 508H798Q825 508 825 530V648Q825 667 800 667H211Z" class="inside"/>
+<path d="M210 502C91 502 90 672 210 674Z" fill="#fff"/>
+<path d="M211 496C85 496 77 676 211 680L211 669C98 665 103 511 211 507Z" fill="#cce9ee" stroke="#386572" stroke-width="2.5"/>
+<rect x="202" y="491" width="13" height="194" rx="3" class="shell"/>
+<path d="M132 593H244" stroke="#608c98" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M230 572L246 578V605L230 611Z" fill="#284a56"/><rect x="245" y="563" width="15" height="55" class="board"/>
+<text x="239" y="545" class="name">OV2640</text>
+<path d="M260 590H382" class="wire" marker-end="url(#arrow)"/><text x="318" y="578" text-anchor="middle" class="small">DVP</text>
+<rect x="386" y="553" width="159" height="69" rx="5" class="board"/>
+<text x="466" y="582" text-anchor="middle" class="name">ESP32-S3</text><text x="466" y="608" text-anchor="middle" class="small">mit PSRAM</text>
+<path d="M548 590H638" class="wire" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="592" y="578" text-anchor="middle" class="small">SPI</text>
+<rect x="643" y="558" width="112" height="60" rx="5" class="board"/><text x="699" y="595" text-anchor="middle" class="name">W5500</text>
+<path d="M755 590H833" class="wire"/><rect x="825" y="578" width="21" height="24" class="pad"/>
+<path d="M462 624V647H594" class="wire" stroke-dasharray="5 4" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="607" y="653" class="small">UART zum DHBW-µC</text>
+<path d="M117 635L91 686V702" class="leader"/><text x="66" y="724" class="small">Transparentes Bugfenster</text>
+<path d="M52 763H1448" stroke="#284a56" stroke-width="2"/>
+<text x="52" y="798" class="cap">DATENFLÜSSE</text><text x="52" y="833" class="small">Zum Webclient: JPEG-Livebild, Tiefe, Geschwindigkeitsstufe, Neigungswinkel und Leckstatus.</text>
+<text x="52" y="860" class="small">Zum DHBW-Controller: Fahrbefehle, z. B. Abtauchen, Auftauchen, Links und Rechts.</text>
+<path d="M907 787V880" stroke="#bbccce"/>
+<text x="934" y="799" class="cap">EINBAUSTAND</text><text x="934" y="833" class="small">Gehäuseform und Bauteillage sind Vorschläge.</text>
+<text x="934" y="860" class="small">Befestigung, Dichtungen und Maße sind noch offen.</text>
+</svg>
