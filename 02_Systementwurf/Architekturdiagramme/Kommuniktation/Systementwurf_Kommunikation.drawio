@@ -1,0 +1,864 @@
+<mxfile host="app.diagrams.net" compressed="false" pages="4">
+  <diagram name="01  UML-Komponenten" id="sd-1">
+    <mxGraphModel dx="1516" dy="1236" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1600" pageHeight="1120" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p1-2" parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;" value="SYSTEMENTWURF KOMMUNIKATION" vertex="1">
+          <mxGeometry height="24" width="840" x="44" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-3" parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;" value="ENTWURF      •      27.12.2026        /        01" vertex="1">
+          <mxGeometry height="24" width="446" x="1110" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-4" parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=36;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;" value="Kommunikationsarchitektur" vertex="1">
+          <mxGeometry height="50" width="1510" x="42" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-5" parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;" value="&lt;div&gt;Die&amp;nbsp;Console nutzt drei Dienste des ESP32-S3 für Fahr-, Lenk- und Tauchbefehle, Telemetrie und das Livebild der Bugkamera.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="1510" x="44" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="ui" parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;rounded=1;absoluteArcSize=1;arcSize=20;" value="" vertex="1">
+          <mxGeometry height="158" width="1512" x="44" y="152" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-10" parent="ui" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;" value="Console" vertex="1">
+          <mxGeometry height="27" width="831.6" x="22" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-11" parent="ui" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;" value="Smartphone-Browser · Touchbedienung im Querformat" vertex="1">
+          <mxGeometry height="27" width="658.4" x="831.6" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="client0" parent="ui" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;spacingTop=1;" value="&lt;span style=&quot;font-size: 15px; color: rgb(0, 0, 0); font-weight: normal;&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size: 21px; color: rgb(0, 0, 0); font-weight: bold;&quot;&gt;PilotControlPanel&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size: 17px; color: rgb(0, 0, 0); font-weight: normal;&quot;&gt;Fahrstufe wählen, lenken und tauchen&lt;/span&gt;" vertex="1">
+          <mxGeometry height="94" width="420" x="42" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-19" parent="client0" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="19" width="16" x="391" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-20" parent="client0" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-21" parent="client0" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="21" as="geometry" />
+        </mxCell>
+        <mxCell id="client1" parent="ui" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;spacingTop=1;" value="&lt;span style=&quot;font-size: 15px; color: rgb(0, 0, 0); font-weight: normal;&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size: 21px; color: rgb(0, 0, 0); font-weight: bold;&quot;&gt;TelemetryPanel&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size: 17px; color: rgb(0, 0, 0); font-weight: normal;&quot;&gt;Tauchdaten anzeigen und vor Fehlern warnen&lt;/span&gt;" vertex="1">
+          <mxGeometry height="94" width="420" x="546" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-29" parent="client1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="19" width="16" x="391" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-30" parent="client1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-31" parent="client1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="21" as="geometry" />
+        </mxCell>
+        <mxCell id="client2" parent="ui" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;spacingTop=1;" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:21px;color:#000000;font-weight:bold&quot;&gt;BowCameraView&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px;color:#000000;font-weight:normal&quot;&gt;Livebild der Bugkamera mittig anzeigen&lt;/span&gt;" vertex="1">
+          <mxGeometry height="94" width="420" x="1050" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-39" parent="client2" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="19" width="16" x="391" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-40" parent="client2" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-41" parent="client2" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="21" as="geometry" />
+        </mxCell>
+        <mxCell id="comm" parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;rounded=1;absoluteArcSize=1;arcSize=20;" value="" vertex="1">
+          <mxGeometry height="295" width="1512" x="44" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-13" parent="comm" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;" value="SmartDiveGateway" vertex="1">
+          <mxGeometry height="27" width="831.6" x="22" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-14" parent="comm" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;" value="ESP32-S3 · Webserver und UART-Anbindung" vertex="1">
+          <mxGeometry height="27" width="400" x="822" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="api0" parent="comm" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:20px;color:#000000;font-weight:bold&quot;&gt;IPilotCommands&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;Fahr-, Lenk- und Tauchbefehle entgegennehmen&lt;/span&gt;" vertex="1">
+          <mxGeometry height="82" width="420" x="42" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="svc0" parent="comm" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;spacingTop=1;" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:21px;color:#000000;font-weight:bold&quot;&gt;PilotCommandRelay&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px;color:#000000;font-weight:normal&quot;&gt;Steuerbefehle per UART an den STM32 senden&lt;/span&gt;" vertex="1">
+          <mxGeometry height="94" width="420" x="42" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-24" parent="svc0" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="19" width="16" x="391" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-25" parent="svc0" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-26" parent="svc0" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="21" as="geometry" />
+        </mxCell>
+        <mxCell id="api1" parent="comm" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;" value="&lt;span style=&quot;font-size: 15px; color: rgb(0, 0, 0); font-weight: normal;&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size: 20px; color: rgb(0, 0, 0); font-weight: bold;&quot;&gt;ITelemetry&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: rgb(0, 0, 0); font-weight: normal;&quot;&gt;Aktuelle Tauch- und Fahrzeugdaten bereitstellen&lt;/span&gt;" vertex="1">
+          <mxGeometry height="82" width="420" x="546" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="svc1" parent="comm" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;spacingTop=1;" value="&lt;span style=&quot;font-size: 15px; color: rgb(0, 0, 0); font-weight: normal;&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size: 21px; color: rgb(0, 0, 0); font-weight: bold;&quot;&gt;TelemetryRelay&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size: 17px; color: rgb(0, 0, 0); font-weight: normal;&quot;&gt;STM32-Telemetrie an die Bedienseite senden&lt;/span&gt;" vertex="1">
+          <mxGeometry height="94" width="420" x="546" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-34" parent="svc1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="19" width="16" x="391" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-35" parent="svc1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-36" parent="svc1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="21" as="geometry" />
+        </mxCell>
+        <mxCell id="api2" parent="comm" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:20px;color:#000000;font-weight:bold&quot;&gt;IBowCameraStream&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;Livebild für den Browser bereitstellen&lt;/span&gt;" vertex="1">
+          <mxGeometry height="82" width="420" x="1050" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="svc2" parent="comm" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;spacingTop=1;" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:21px;color:#000000;font-weight:bold&quot;&gt;BowCameraStreamer&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px;color:#000000;font-weight:normal&quot;&gt;OV2640-Bilder erfassen und übertragen&lt;/span&gt;" vertex="1">
+          <mxGeometry height="94" width="420" x="1050" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-44" parent="svc2" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="19" width="16" x="391" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-45" parent="svc2" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-46" parent="svc2" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="21" as="geometry" />
+        </mxCell>
+        <mxCell id="ext" parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;rounded=1;absoluteArcSize=1;arcSize=20;" value="" vertex="1">
+          <mxGeometry height="267" width="1512" x="44" y="747" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-16" parent="ext" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;" value="Bordsysteme" vertex="1">
+          <mxGeometry height="27" width="831.6" x="22" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-17" parent="ext" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;" value="Fahrzeugsteuerung und Bugkamera" vertex="1">
+          <mxGeometry height="27" width="400" x="822" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="io0" parent="ext" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:20px;color:#000000;font-weight:bold&quot;&gt;IUartCommandSink&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;Steuerbefehle am STM32 empfangen&lt;/span&gt;" vertex="1">
+          <mxGeometry height="82" width="420" x="42" y="43" as="geometry" />
+        </mxCell>
+        <mxCell id="io1" parent="ext" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:20px;color:#000000;font-weight:bold&quot;&gt;IUartTelemetrySource&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;Tiefe, Neigung, Fahrstufe und Leckstatus liefern&lt;/span&gt;" vertex="1">
+          <mxGeometry height="82" width="420" x="546" y="43" as="geometry" />
+        </mxCell>
+        <mxCell id="io2" parent="ext" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:20px;color:#000000;font-weight:bold&quot;&gt;ICameraFrameSource&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;Einzelbilder der Bugkamera bereitstellen&lt;/span&gt;" vertex="1">
+          <mxGeometry height="82" width="420" x="1050" y="43" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl" parent="ext" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;spacingTop=1;" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;subsystem&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:21px;color:#000000;font-weight:bold&quot;&gt;SubmarineController&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px;color:#000000;font-weight:normal&quot;&gt;STM32 · Steuerbefehle ausführen und Fahrzeugzustand melden&lt;/span&gt;" vertex="1">
+          <mxGeometry height="84" width="924" x="42" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-49" parent="ctrl" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="19" width="16" x="895" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-50" parent="ctrl" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="890" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-51" parent="ctrl" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="890" y="21" as="geometry" />
+        </mxCell>
+        <mxCell id="cam" parent="ext" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;spacingTop=1;" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:21px;color:#000000;font-weight:bold&quot;&gt;BowCamera&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px;color:#000000;font-weight:normal&quot;&gt;OV2640 · Fahrbereich vor dem Bug erfassen&lt;/span&gt;" vertex="1">
+          <mxGeometry height="84" width="420" x="1050" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-53" parent="cam" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="19" width="16" x="391" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-54" parent="cam" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-55" parent="cam" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1.1;" value="" vertex="1">
+          <mxGeometry height="4" width="9" x="386" y="21" as="geometry" />
+        </mxCell>
+        <mxCell id="edge56" edge="1" parent="1" source="client0" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="api0" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge57" edge="1" parent="1" source="svc0" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=block;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="api0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge58" edge="1" parent="1" source="svc0" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="io0" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge59" edge="1" parent="1" source="ctrl" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=block;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.22727272727272727;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="io0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge60" edge="1" parent="1" source="client1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="api1" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge61" edge="1" parent="1" source="svc1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=block;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="api1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge62" edge="1" parent="1" source="svc1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="io1" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge63" edge="1" parent="1" source="ctrl" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=block;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.7727272727272727;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="io1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge64" edge="1" parent="1" source="client2" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="api2" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge65" edge="1" parent="1" source="svc2" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=block;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="api2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge66" edge="1" parent="1" source="svc2" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="io2" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge67" edge="1" parent="1" source="cam" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=block;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="io2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="02  UML-Verteilung" id="sd-2">
+    <mxGraphModel dx="1600" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1600" pageHeight="1120" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p2-2" parent="1" vertex="1" value="SMARTDIVE     /     SYSTEMENTWURF KOMMUNIKATION" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="44" y="23" width="840" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-3" parent="1" vertex="1" value="ENTWURF      •      27.12.2026        /        02" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1110" y="23" width="446" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-4" parent="1" vertex="1" value="SmartDive-Bordnetz und Kommunikationsboje" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=36;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="42" y="53" width="1510" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-5" parent="1" vertex="1" value="Das SmartDiveGateway liefert die Bedienseite über das Ethernet-Kabel und das lokale WLAN der Boje an den Smartphone-Browser aus." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="44" y="108" width="1510" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-6" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#000000;strokeColor=none;spacing=0;">
+          <mxGeometry x="44" y="1059" width="1512" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-7" parent="1" vertex="1" value="MCT-SD-REQ-001   /   V0.0.1     •     boje/requirements   ·   03afe4b     /     PR #1 offen" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="44" y="1072" width="1040" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-8" parent="1" vertex="1" value="UML-Verteilung     /     02" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1080" y="1072" width="476" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="bed" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;rounded=1;absoluteArcSize=1;arcSize=20;">
+          <mxGeometry x="44" y="162" width="362" height="322" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-10" parent="bed" vertex="1" value="Bedienstation" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="22" y="10" width="199.10000000000002" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-11" parent="bed" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="199.10000000000002" y="10" width="140.9" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="buoy" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;rounded=1;absoluteArcSize=1;arcSize=20;">
+          <mxGeometry x="590" y="162" width="360" height="322" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-13" parent="buoy" vertex="1" value="Kommunikationsboje" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="22" y="10" width="198.00000000000003" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-14" parent="buoy" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="198.0" y="10" width="140.0" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;rounded=1;absoluteArcSize=1;arcSize=20;">
+          <mxGeometry x="1132" y="162" width="424" height="322" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-16" parent="sub" vertex="1" value="U-Boot" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="22" y="10" width="233.20000000000002" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-17" parent="sub" vertex="1" value="Netzwerkzugang" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="233.20000000000005" y="10" width="168.8" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="hull" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;rounded=1;absoluteArcSize=1;arcSize=20;">
+          <mxGeometry x="44" y="563" width="1512" height="321" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-19" parent="hull" vertex="1" value="U-Boot" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="22" y="10" width="831.6" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-20" parent="hull" vertex="1" value="Bordelektronik" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="831.6" y="10" width="658.4" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="hand" parent="bed" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;">
+          <mxGeometry x="22" y="55" width="318" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-22" parent="hand" vertex="1" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="10" y="12" width="298" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-23" parent="hand" vertex="1" value="Smartphone" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="4" y="38" width="310" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-24" parent="hand" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;subsystem&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#000000;font-weight:bold&quot;&gt;SmartDiveConsole&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;U-Boot im Browser steuern&lt;br&gt;Livebild und Telemetrie anzeigen&lt;/span&gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="18" y="86" width="282" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="ap" parent="buoy" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;">
+          <mxGeometry x="22" y="55" width="316" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-26" parent="ap" vertex="1" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="10" y="12" width="296" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-27" parent="ap" vertex="1" value="TP-Link" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="4" y="38" width="308" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-28" parent="ap" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#000000;font-weight:bold&quot;&gt;BuoyAccessPoint&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;Bojen-WLAN bereitstellen und&lt;br&gt;mit der Ethernet-Leitung zum&lt;br&gt;U-Boot verbinden&lt;/span&gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="18" y="86" width="280" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="w5" parent="sub" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;">
+          <mxGeometry x="22" y="55" width="380" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-30" parent="w5" vertex="1" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="10" y="12" width="360" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-31" parent="w5" vertex="1" value="W5500" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="4" y="38" width="372" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-32" parent="w5" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#000000;font-weight:bold&quot;&gt;TetherEthernetPort&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;Daten zwischen der Boje und&lt;br&gt;der SPI-Schnittstelle des ESP32-S3&lt;br&gt;in beiden Richtungen übertragen&lt;/span&gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="18" y="86" width="344" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="stm" parent="hull" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;">
+          <mxGeometry x="22" y="56" width="358" height="236" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-34" parent="stm" vertex="1" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="10" y="12" width="338" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-35" parent="stm" vertex="1" value="STM32" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="4" y="38" width="350" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-36" parent="stm" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;subsystem&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#000000;font-weight:bold&quot;&gt;SubmarineController&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;Befehle empfangen und ausführen&lt;br&gt;Zustandsdaten zurückmelden&lt;/span&gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="18" y="86" width="322" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="ov" parent="hull" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;">
+          <mxGeometry x="555" y="56" width="350" height="236" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-38" parent="ov" vertex="1" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="10" y="12" width="330" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-39" parent="ov" vertex="1" value="OV2640" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="4" y="38" width="342" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-40" parent="ov" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#000000;font-weight:bold&quot;&gt;BowCamera&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;Blick in Fahrtrichtung&lt;br&gt;Bilder an den ESP32-S3 liefern&lt;/span&gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="18" y="86" width="314" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="esp" parent="hull" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;">
+          <mxGeometry x="1110" y="56" width="380" height="236" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-42" parent="esp" vertex="1" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="10" y="12" width="360" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-43" parent="esp" vertex="1" value="ESP32-S3" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="4" y="38" width="372" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-44" parent="esp" vertex="1" value="&lt;span style=&quot;font-size:15px;color:#000000;font-weight:normal&quot;&gt;&amp;lt;&amp;lt;subsystem&amp;gt;&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#000000;font-weight:bold&quot;&gt;SmartDiveGateway&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;Bedienseite und Video bereitstellen&lt;br&gt;Steuerung und Telemetrie zwischen&lt;br&gt;Browser und UART vermitteln&lt;/span&gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="18" y="86" width="344" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="edge45" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=none;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="hand" target="ap" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge46" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=none;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ap" target="w5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-47" parent="1" vertex="1" value="WLAN" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="385" y="294" width="226" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-48" parent="1" vertex="1" value="freie Sicht&lt;br&gt;Abstand ≤ 20 m" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="385" y="347" width="226" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-49" parent="1" vertex="1" value="Ethernet" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="929" y="294" width="224" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-50" parent="1" vertex="1" value="Kabel zwischen&lt;br&gt;Boje und U-Boot" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="929" y="347" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="edge51" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=none;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="w5" target="esp" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-52" parent="1" vertex="1" value="SPI" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1356" y="504" width="147" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="edge53" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=none;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov" target="esp" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-54" parent="1" vertex="1" value="DVP" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="951" y="685" width="202" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-55" parent="1" vertex="1" value="Bilddaten zum ESP&lt;br&gt;SCCB und XCLK&lt;br&gt;für die Kamera" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="952" y="748" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="edge56" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=none;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=0;entryX=0.24;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="stm" target="esp" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="245" y="525" />
+              <mxPoint x="1245.2" y="525" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2-57" parent="1" vertex="1" value="UART  ·  bidirektional zwischen ESP32-S3 und STM32" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="277" y="489" width="846" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-58" parent="1" vertex="1" value="STM32 empfängt Steuerbefehle und sendet Telemetrie an den ESP32-S3." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="276" y="532" width="866" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-59" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="44" y="905" width="737" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-60" parent="p2-59" vertex="1" value="Betrieb ohne Internet  ·  ID-1000 bis ID-1040" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="10" width="705" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-61" parent="p2-59" vertex="1" value="Maximal ein Smartphone darf gleichzeitig steuern. Die Kommunikation muss in beiden Richtungen bei 0 bis 3 m Tauchtiefe funktionieren. Die 20 m begrenzen den Betriebsabstand bei freier Sicht." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="39" width="701" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-62" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="800" y="905" width="756" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-63" parent="p2-62" vertex="1" value="Kommunikationsboje  ·  Hardwarestand" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="10" width="724" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-64" parent="p2-62" vertex="1" value="Für die Boje ist ein TP-Link-Access-Point vorgesehen. Das genaue Modell ist offen. Die Anbindung von W5500 und OV2640 folgt dem Kamera- und Bojenentwurf im Repository." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="39" width="720" height="85" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="03  UML-Sequenz" id="sd-3">
+    <mxGraphModel dx="1600" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1600" pageHeight="1120" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p3-2" parent="1" vertex="1" value="SMARTDIVE     /     SYSTEMENTWURF KOMMUNIKATION" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="44" y="23" width="840" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-3" parent="1" vertex="1" value="ENTWURF      •      27.12.2026        /        03" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1110" y="23" width="446" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-4" parent="1" vertex="1" value="SmartDive-Steuerbetrieb mit Telemetrie und Livebild" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=36;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="42" y="53" width="1510" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-5" parent="1" vertex="1" value="Die SmartDiveConsole kommuniziert über den BuoyAccessPoint und den TetherEthernetPort mit dem SmartDiveGateway. Blatt 2 zeigt den Übertragungsweg." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="44" y="108" width="1510" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-6" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#000000;strokeColor=none;spacing=0;">
+          <mxGeometry x="44" y="1059" width="1512" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-7" parent="1" vertex="1" value="MCT-SD-REQ-001   /   V0.0.1     •     boje/requirements   ·   03afe4b     /     PR #1 offen" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="44" y="1072" width="1040" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-8" parent="1" vertex="1" value="UML-Sequenz     /     03" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1080" y="1072" width="476" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-9" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=#000000;spacing=0;">
+          <mxGeometry x="45" y="355" width="1509" height="535" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-10" parent="1" vertex="1" value="par" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;">
+          <mxGeometry x="45" y="355" width="70" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-11" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=#000000;spacing=0;dashed=1;dashPattern=6 5;strokeWidth=1;">
+          <mxGeometry x="46" y="578" width="1507" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-12" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=#000000;spacing=0;dashed=1;dashPattern=6 5;strokeWidth=1;">
+          <mxGeometry x="46" y="730" width="1507" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="head0" parent="1" vertex="1" value="&lt;span style=&quot;font-size:20px;color:#000000;font-weight:bold&quot;&gt;SmartDiveConsole&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;Smartphone-Browser&lt;/span&gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;">
+          <mxGeometry x="88" y="160" width="268" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;">
+          <mxGeometry x="221" y="229" width="2" height="650" as="geometry" />
+        </mxCell>
+        <mxCell id="end0" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;">
+          <mxGeometry x="221" y="878" width="2" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge16" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=none;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="head0" target="end0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="head1" parent="1" vertex="1" value="&lt;span style=&quot;font-size:20px;color:#000000;font-weight:bold&quot;&gt;SmartDiveGateway&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;ESP32-S3&lt;/span&gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;">
+          <mxGeometry x="535" y="160" width="268" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;">
+          <mxGeometry x="668" y="229" width="2" height="650" as="geometry" />
+        </mxCell>
+        <mxCell id="end1" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;">
+          <mxGeometry x="668" y="878" width="2" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge20" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=none;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="head1" target="end1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="head2" parent="1" vertex="1" value="&lt;span style=&quot;font-size:20px;color:#000000;font-weight:bold&quot;&gt;SubmarineController&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;STM32&lt;/span&gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;">
+          <mxGeometry x="958" y="160" width="268" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;">
+          <mxGeometry x="1091" y="229" width="2" height="650" as="geometry" />
+        </mxCell>
+        <mxCell id="end2" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;">
+          <mxGeometry x="1091" y="878" width="2" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge24" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=none;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="head2" target="end2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="head3" parent="1" vertex="1" value="&lt;span style=&quot;font-size:20px;color:#000000;font-weight:bold&quot;&gt;BowCamera&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:16px;color:#000000;font-weight:normal&quot;&gt;OV2640&lt;/span&gt;" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;">
+          <mxGeometry x="1281" y="160" width="268" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="lane3" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;">
+          <mxGeometry x="1414" y="229" width="2" height="650" as="geometry" />
+        </mxCell>
+        <mxCell id="end3" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;">
+          <mxGeometry x="1414" y="878" width="2" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge28" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=none;endSize=12;endFill=0;startArrow=none;dashed=1;dashPattern=4 3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="head3" target="end3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge29" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=0.07230769230769231;entryX=0.5;entryY=0.07230769230769231;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lane0" target="lane1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-30" parent="1" vertex="1" value="Bedienseite lokal aufrufen" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="226" y="244" width="439" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="edge31" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=0.15076923076923077;entryX=0.5;entryY=0.15076923076923077;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lane1" target="lane0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-32" parent="1" vertex="1" value="Bedienoberfläche ausliefern" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="226" y="295" width="439" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-33" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="810" y="245" width="737" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-34" parent="p3-33" vertex="1" value="Automatischer Start  ·  ID-1160" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="10" width="705" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-35" parent="p3-33" vertex="1" value="Beim Öffnen der Bedienseite startet das Livebild ohne weitere Eingabe." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="39" width="701" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-36" parent="1" vertex="1" value="IPilotCommands · Steuerbefehle" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="251" y="363" width="368" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="edge37" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=0.33076923076923076;entryX=0.5;entryY=0.33076923076923076;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lane0" target="lane1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-38" parent="1" vertex="1" value="Fahrstufe, Lenk- oder Tauchbefehl" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="226" y="412" width="439" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="edge39" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=0.4;entryX=0.5;entryY=0.4;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lane1" target="lane2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-40" parent="1" vertex="1" value="Steuerbefehl über UART" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="673" y="457" width="415" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="edge41" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=0.4646153846153846;entryX=0.5;entryY=0.4646153846153846;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lane0" target="lane1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-42" parent="1" vertex="1" value="Pfeiltaste losgelassen → Lenkung neutral" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="226" y="499" width="439" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="edge43" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=0.5169230769230769;entryX=0.5;entryY=0.5169230769230769;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lane1" target="lane2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-44" parent="1" vertex="1" value="Lenkung über UART neutral stellen" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="673" y="533" width="415" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-45" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="1126" y="382" width="402" height="163" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-46" parent="p3-45" vertex="1" value="ID-1308  ·  höchstens 200 ms" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="10" width="370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-47" parent="p3-45" vertex="1" value="Von der Eingabe am Smartphone bis zum vollständigen Empfang am STM32. Die Zeit gilt auch bei aktiver Telemetrie und laufendem Video." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="39" width="366" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-48" parent="1" vertex="1" value="IDiveTelemetry · Fahrzeugzustand" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="251" y="589" width="391" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="edge49" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=0.66;entryX=0.5;entryY=0.66;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lane2" target="lane1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-50" parent="1" vertex="1" value="Tiefe, Neigung, Stufe und Leckstatus" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="673" y="626" width="415" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="edge51" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=0.7353846153846154;entryX=0.5;entryY=0.7353846153846154;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lane1" target="lane0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-52" parent="1" vertex="1" value="Zustandsdaten für die Anzeige" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="226" y="675" width="439" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-53" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="1126" y="598" width="402" height="113" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-54" parent="p3-53" vertex="1" value="ID-1260 und ID-1280" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="10" width="370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-55" parent="p3-53" vertex="1" value="Alle vier Werte gleichzeitig anzeigen. Kritische Fehler optisch hervorheben." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="39" width="366" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-56" parent="1" vertex="1" value="IBowCameraStream · Livebild" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="251" y="739" width="368" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="edge57" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=0.8846153846153846;entryX=0.5;entryY=0.8846153846153846;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lane3" target="lane1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-58" parent="1" vertex="1" value="Kamerabild übertragen" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="673" y="772" width="738" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="edge59" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.7;endArrow=open;endSize=12;endFill=0;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=0.9723076923076923;entryX=0.5;entryY=0.9723076923076923;exitPerimeter=0;entryPerimeter=0;fontSize=16;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lane1" target="lane0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-60" parent="1" vertex="1" value="Bild an den Browser übertragen" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="226" y="829" width="439" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-61" parent="1" vertex="1" value="ID-1130  ·  Aufnahme bis zur Anzeige im Browser ≤ 300 ms" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="760" y="825" width="586" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-62" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="44" y="911" width="743" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-63" parent="p3-62" vertex="1" value="Paralleler Betrieb  ·  ID-1140 und ID-1150" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="10" width="711" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-64" parent="p3-62" vertex="1" value="Die drei Abläufe dürfen sich zeitlich überlagern. Das Video muss mindestens 20 Minuten unterbrechungsfrei laufen und dabei die Bild- und Latenzvorgaben erfüllen." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="39" width="707" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-65" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="805" y="911" width="751" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-66" parent="p3-65" vertex="1" value="SmartDiveGateway · Schnittstellen" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="10" width="719" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-67" parent="p3-65" vertex="1" value="Die Pfeile zeigen fachliche Nachrichten. Transportprotokolle, Taktung und Telegrammaufbau sind offen. Die Neutralstellung beim Loslassen betrifft nur die Lenkung." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="39" width="715" height="81" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="04  Anforderungszuordnung" id="sd-4">
+    <mxGraphModel dx="1600" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1600" pageHeight="1120" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p4-2" parent="1" vertex="1" value="SMARTDIVE     /     SYSTEMENTWURF KOMMUNIKATION" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="44" y="23" width="840" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-3" parent="1" vertex="1" value="ENTWURF      •      27.12.2026        /        04" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1110" y="23" width="446" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-4" parent="1" vertex="1" value="SmartDive-Anforderungen und beteiligte Komponenten" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=36;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="42" y="53" width="1510" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-5" parent="1" vertex="1" value="Die Zuordnung umfasst 36 Anforderungen und eine reservierte ID aus dem Tabellenblatt „Requirements“. Alle Leistungswerte sind Prüfziele für den Prototyp." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="44" y="108" width="1510" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-6" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#000000;strokeColor=none;spacing=0;">
+          <mxGeometry x="44" y="1059" width="1512" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-7" parent="1" vertex="1" value="MCT-SD-REQ-001   /   V0.0.1     •     boje/requirements   ·   03afe4b     /     PR #1 offen" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="44" y="1072" width="1040" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-8" parent="1" vertex="1" value="Anforderungszuordnung     /     04" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1080" y="1072" width="476" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-9" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;">
+          <mxGeometry x="44" y="159" width="1512" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-10" parent="1" vertex="1" value="Requirement-IDs" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="58" y="159" width="329" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-11" parent="1" vertex="1" value="Komponenten" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="415" y="159" width="273" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-12" parent="1" vertex="1" value="Vorgabe für den Entwurf" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="716" y="159" width="727" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-13" parent="1" vertex="1" value="Blatt" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1471" y="159" width="71" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-14" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=0.8;">
+          <mxGeometry x="44" y="203" width="1512" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-15" parent="p4-14" vertex="1" value="ID-1000 · ID-1020 · ID-1030" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="14" y="1" width="329" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-16" parent="p4-14" vertex="1" value="BuoyAccessPoint&lt;br&gt;SmartDiveGateway" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="371" y="1" width="273" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-17" parent="p4-14" vertex="1" value="Lokales WLAN ohne Internet. Höchstens ein Smartphone steuert gleichzeitig." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="672" y="1" width="727" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-18" parent="p4-14" vertex="1" value="2" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1427" y="1" width="71" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-19" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=0.8;">
+          <mxGeometry x="44" y="247" width="1512" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-20" parent="p4-19" vertex="1" value="ID-1010 · ID-1040" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="14" y="1" width="329" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-21" parent="p4-19" vertex="1" value="BuoyAccessPoint&lt;br&gt;TetherEthernetPort" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="371" y="1" width="273" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-22" parent="p4-19" vertex="1" value="Bei freier Sicht maximal 20 m zwischen Smartphone und Boje. Bidirektionale Kommunikation bei 0 bis 3 m Tauchtiefe." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="672" y="1" width="727" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-23" parent="p4-19" vertex="1" value="2" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1427" y="1" width="71" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-24" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=0.8;">
+          <mxGeometry x="44" y="302" width="1512" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-25" parent="p4-24" vertex="1" value="ID-1100 · ID-1160 · ID-1170" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="14" y="1" width="329" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-26" parent="p4-24" vertex="1" value="BowCamera&lt;br&gt;BowCameraView" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="371" y="1" width="273" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-27" parent="p4-24" vertex="1" value="Kamera in Fahrtrichtung. Beim Öffnen der Bedienseite startet die Bildübertragung im Browser automatisch." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="672" y="1" width="727" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-28" parent="p4-24" vertex="1" value="1, 2, 3" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1427" y="1" width="71" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-29" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=0.8;">
+          <mxGeometry x="44" y="357" width="1512" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-30" parent="p4-29" vertex="1" value="ID-1110 · ID-1120 · ID-1130" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="14" y="1" width="329" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-31" parent="p4-29" vertex="1" value="BowCameraStreamer&lt;br&gt;BowCameraView" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="371" y="1" width="273" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-32" parent="p4-29" vertex="1" value="Mindestens 1280 × 720 Pixel. Bei 720p mindestens 10 Bilder/s im Browser, Ziel 30 Bilder/s. Höchstens 300 ms von der Aufnahme bis zur Anzeige." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="672" y="1" width="727" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-33" parent="p4-29" vertex="1" value="1, 3" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1427" y="1" width="71" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-34" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=0.8;">
+          <mxGeometry x="44" y="412" width="1512" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-35" parent="p4-34" vertex="1" value="ID-1140 · ID-1150" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="14" y="1" width="329" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-36" parent="p4-34" vertex="1" value="SmartDiveGateway" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="371" y="1" width="273" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-37" parent="p4-34" vertex="1" value="Video mindestens 20 Minuten ohne Unterbrechung. Bildvorgaben auch bei gleichzeitiger Steuerung und Telemetrie einhalten." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="672" y="1" width="727" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-38" parent="p4-34" vertex="1" value="3" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1427" y="1" width="71" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-39" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=0.8;">
+          <mxGeometry x="44" y="467" width="1512" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-40" parent="p4-39" vertex="1" value="ID-1200 · ID-1210 · ID-1220&lt;br&gt;ID-1230 · ID-1290" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="14" y="1" width="329" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-41" parent="p4-39" vertex="1" value="SmartDiveConsole&lt;br&gt;SmartDiveGateway" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="371" y="1" width="273" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-42" parent="p4-39" vertex="1" value="Bedienung per Touch über eine lokale Adresse ohne zusätzliche App. Im Querformat sind alle Anzeigen und Bedienelemente ohne Scrollen erreichbar." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="672" y="1" width="727" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-43" parent="p4-39" vertex="1" value="1, 2, 3" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1427" y="1" width="71" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-44" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=0.8;">
+          <mxGeometry x="44" y="522" width="1512" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-45" parent="p4-44" vertex="1" value="ID-1240 · ID-1250 · ID-1254" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="14" y="1" width="329" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-46" parent="p4-44" vertex="1" value="PilotControlPanel&lt;br&gt;BowCameraView" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="371" y="1" width="273" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-47" parent="p4-44" vertex="1" value="Livebild mittig und alle Bedienelemente gleichzeitig sichtbar. Fahrstufe und Lenkung lassen sich gleichzeitig bedienen." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="672" y="1" width="727" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-48" parent="p4-44" vertex="1" value="1" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1427" y="1" width="71" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-49" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=0.8;">
+          <mxGeometry x="44" y="577" width="1512" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-50" parent="p4-49" vertex="1" value="ID-1251 · ID-1252 · ID-1301" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="14" y="1" width="329" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-51" parent="p4-49" vertex="1" value="PilotControlPanel&lt;br&gt;PilotCommandRelay" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="371" y="1" width="273" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-52" parent="p4-49" vertex="1" value="Links rastet ein vertikaler Schieberegler auf 0, 1, 2 oder 3 ein. Stufe an den STM32 senden und nach dem Loslassen beibehalten, außer bei Stopp oder Fehler." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="672" y="1" width="727" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-53" parent="p4-49" vertex="1" value="1, 3" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1427" y="1" width="71" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-54" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=0.8;">
+          <mxGeometry x="44" y="632" width="1512" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-55" parent="p4-54" vertex="1" value="ID-1253 · ID-1303 · ID-1304&lt;br&gt;ID-1305" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="14" y="1" width="329" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-56" parent="p4-54" vertex="1" value="PilotControlPanel&lt;br&gt;PilotCommandRelay" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="371" y="1" width="273" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-57" parent="p4-54" vertex="1" value="Rechts je eine Pfeiltaste für links und rechts. Lenken, solange die Taste gedrückt ist. Beim Loslassen neutral senden, unabhängig von der Fahrstufe." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="672" y="1" width="727" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-58" parent="p4-54" vertex="1" value="1, 3" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1427" y="1" width="71" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-59" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=0.8;">
+          <mxGeometry x="44" y="687" width="1512" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-60" parent="p4-59" vertex="1" value="ID-1255 · ID-1306 · ID-1307" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="14" y="1" width="329" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-61" parent="p4-59" vertex="1" value="PilotControlPanel&lt;br&gt;SubmarineController" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="371" y="1" width="273" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-62" parent="p4-59" vertex="1" value="Separate Bedienelemente für Ab- und Auftauchen. Der STM32 erhält den jeweiligen Befehl und übernimmt die Pumpenansteuerung." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="672" y="1" width="727" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-63" parent="p4-59" vertex="1" value="1, 3" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1427" y="1" width="71" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-64" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=0.8;">
+          <mxGeometry x="44" y="742" width="1512" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-65" parent="p4-64" vertex="1" value="ID-1260 · ID-1280" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="14" y="1" width="329" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-66" parent="p4-64" vertex="1" value="DiveTelemetryRelay&lt;br&gt;DiveTelemetryPanel" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="371" y="1" width="273" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-67" parent="p4-64" vertex="1" value="Tiefe, Neigungswinkel, aktuelle Stufe und Leckstatus gleichzeitig anzeigen. Kritische Fehlermeldungen optisch hervorheben." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="672" y="1" width="727" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-68" parent="p4-64" vertex="1" value="1, 3" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1427" y="1" width="71" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-69" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=0.8;">
+          <mxGeometry x="44" y="797" width="1512" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-70" parent="p4-69" vertex="1" value="ID-1300 · ID-1308 · ID-1309" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="14" y="1" width="329" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-71" parent="p4-69" vertex="1" value="PilotCommandRelay&lt;br&gt;SubmarineController" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="371" y="1" width="273" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-72" parent="p4-69" vertex="1" value="Smartphone → Boje → ESP32-S3 → STM32. Maximal 200 ms ab Eingabe bis Empfang. Bidirektionale UART für Befehle und Telemetrie." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="672" y="1" width="727" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-73" parent="p4-69" vertex="1" value="2, 3" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1427" y="1" width="71" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-74" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=0.8;">
+          <mxGeometry x="44" y="852" width="1512" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-75" parent="p4-74" vertex="1" value="ID-1302" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="14" y="1" width="329" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-76" parent="p4-74" vertex="1" value="Reserviert" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="371" y="1" width="273" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-77" parent="p4-74" vertex="1" value="Für die Rückwärtsfahrt ist noch kein Steuerbefehl spezifiziert." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="672" y="1" width="727" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-78" parent="p4-74" vertex="1" value="offen" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="1427" y="1" width="71" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-79" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="44" y="913" width="745" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-80" parent="p4-79" vertex="1" value="Noch festzulegen  ·  ID-1210 und ID-1309" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="10" width="713" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-81" parent="p4-79" vertex="1" value="Lokale IP-Adresse oder Hostname, UART-Baudrate, Nachrichtenformat und Prüfsumme sind offen. Die Protokolle für Video, Befehle und Telemetrie sind offen." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="39" width="709" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-82" parent="1" vertex="1" value="" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;spacing=0;strokeWidth=1;">
+          <mxGeometry x="805" y="913" width="751" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-83" parent="p4-82" vertex="1" value="Mit dem Fahrzeugteam abzustimmen" style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="10" width="719" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-84" parent="p4-82" vertex="1" value="Die konkreten kritischen Fehler für ID-1280, die Reaktion bei Verbindungsverlust und die Vergabe des Steuerzugriffs sind offen. Das Team muss die Leistungswerte am Prototyp prüfen." style="html=1;whiteSpace=wrap;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#000000;fillColor=none;strokeColor=none;spacing=0;connectable=0;">
+          <mxGeometry x="20" y="39" width="715" height="78" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
