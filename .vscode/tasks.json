@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "PumpeTest: Nur kompilieren",
+            "type": "process",
+            "group": "build",
+            "command": "powershell.exe",
+            "args": [
+                "-NoProfile", "-ExecutionPolicy", "RemoteSigned",
+                "-File", "${workspaceFolder}/.vscode/Build-PumpeTest.ps1"
+            ],
+            "problemMatcher": "$gcc"
+        },
+        {
+            "label": "PumpeTest: Kompilieren und flashen",
+            "type": "process",
+            "group": "build",
+            "dependsOn": "PumpeTest: Nur kompilieren",
+            "command": "${env:LOCALAPPDATA}/stm32cube/bundles/programmer/2.24.0+st.1/bin/STM32_Programmer_CLI.exe",
+            "args": [
+                "-c", "port=SWD", "mode=UR", "reset=HWrst", "freq=950",
+                "-w", "${workspaceFolder}/05_Umsetzung_Code/Tauchmechanismus/test/PumpeTest/PumpeTest.bin", "0x08000000",
+                "-v", "-rst"
+            ],
+            "problemMatcher": []
+        }
+    ]
+}

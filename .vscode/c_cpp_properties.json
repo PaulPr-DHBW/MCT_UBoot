@@ -1,0 +1,24 @@
+{
+    "version": 4,
+    "env": {
+        "mctRef": "${workspaceFolder}/../MCTUebungen/01_Ref_CodeVS"
+    },
+    "configurations": [
+        {
+            "name": "NUCLEO-F103RB",
+            "compilerPath": "${env:LOCALAPPDATA}/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/arm-none-eabi-gcc.exe",
+            "compilerArgs": ["-mcpu=cortex-m3", "-mthumb"],
+            "intelliSenseMode": "windows-gcc-arm",
+            "cStandard": "gnu11",
+            "defines": ["STM32F103xB", "USE_HAL_DRIVER"],
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${mctRef}/Core/Inc",
+                "${mctRef}/Drivers/STM32F1xx_HAL_Driver/Inc",
+                "${mctRef}/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy",
+                "${mctRef}/Drivers/CMSIS/Device/ST/STM32F1xx/Include",
+                "${mctRef}/Drivers/CMSIS/Include"
+            ]
+        }
+    ]
+}
